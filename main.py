@@ -1,0 +1,1 @@
+import os\nimport time\n\ndef run_pipeline():\n    print('Starting ML Pipeline...')\n    time.sleep(2)\n    print('Data Preprocessing Complete.')\n    time.sleep(2)\n    print('Model Training Complete.')\n    time.sleep(2)\n    print('Model Deployment Complete.')\n\nif __name__ == '__main__':\n    run_pipeline()
